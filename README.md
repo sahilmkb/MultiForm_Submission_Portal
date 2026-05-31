@@ -83,21 +83,27 @@ Example JSON files are included only to show the expected data shape.
 ## Screenshots
 
 ### Login page
+
 ![Login Page](screenshots/login.png)
 
 ### Registration page
+
 ![Register Page](screenshots/register.png)
 
 ### Dashboard
+
 ![Dashboard Page](screenshots/dashboard.png)
 
 ### Form page
+
 ![Form Page](screenshots/form.png)
 
 ### Submission success popup
+
 ![Submission Success](screenshots/success_popup.png)
 
 ### Submitted Result
+
 ![Submitted Result](screenshots/submitted_result.png)
 
 ## Disclaimer
