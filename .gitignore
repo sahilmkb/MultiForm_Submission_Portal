@@ -1,0 +1,11 @@
+users/users.json
+submissions/*.json
+submissions/certificates/*
+
+!users/users.example.json
+!submissions/*.example.json
+!users/.gitkeep
+!submissions/.gitkeep
+!submissions/certificates/.gitkeep
+
+.DS_Store

@@ -1,0 +1,13 @@
+[
+  {
+    "user_urn": "URN001",
+    "user_email": "demo@example.com",
+    "user_name": "Demo Student",
+    "cgpa": "8.5",
+    "role": "Software Intern",
+    "start_date": "2026-06-01",
+    "end_date": "2026-08-01",
+    "projects": "Demo internship project details.",
+    "submitted_at": "2026-01-01T10:00:00+00:00"
+  }
+]

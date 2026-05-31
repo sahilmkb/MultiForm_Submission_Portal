@@ -1,0 +1,11 @@
+[
+  {
+    "user_urn": "URN001",
+    "user_email": "demo@example.com",
+    "user_name": "Demo Student",
+    "from_date": "2026-01-10",
+    "to_date": "2026-01-12",
+    "reason": "Personal work.",
+    "submitted_at": "2026-01-01T10:00:00+00:00"
+  }
+]

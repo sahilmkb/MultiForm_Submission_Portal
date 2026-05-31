@@ -1,0 +1,15 @@
+[
+  {
+    "user_urn": "URN001",
+    "user_email": "demo@example.com",
+    "user_name": "Demo Student",
+    "semester": "5",
+    "program": "B-Tech Software Engineering",
+    "courses": [
+      "CE-001 :  Network Security",
+      "ME-002 : Cloud Computing"
+    ],
+    "confirm": true,
+    "submitted_at": "2026-01-01T10:00:00+00:00"
+  }
+]

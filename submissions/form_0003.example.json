@@ -1,0 +1,15 @@
+[
+  {
+    "user_urn": "URN001",
+    "user_email": "demo@example.com",
+    "user_name": "Demo Student",
+    "department": "CSE",
+    "semester": "5",
+    "clubs": [
+      "Coding Club",
+      "Robotics Club"
+    ],
+    "rfj": "Interested in building technical projects.",
+    "submitted_at": "2026-01-01T10:00:00+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "fullname": "Demo Student",
+    "email": "demo@example.com",
+    "urn": "URN001",
+    "password": "$2y$10$exampleHashForDocumentationOnly"
+  }
+]

@@ -1,0 +1,327 @@
+/* =========================================
+   GLOBAL RESET + PAGE LAYOUT
+========================================= */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', system-ui, -apple-system, Arial, sans-serif;
+  background: #f6f7fb;
+  color: #1f2937;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================
+   TOP BACK LINK HEADER
+========================================= */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 22px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   WRAPPER — LANDSCAPE + CENTERED
+========================================= */
+.wrap {
+  width: min(1200px, 92vw);
+  margin: auto;
+  padding: 0;
+}
+
+/* =========================================
+   CARD
+========================================= */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(16,24,40,0.08),
+              0 0 0 1px rgba(229,231,235,0.8) inset;
+  overflow: hidden;
+  min-height: 650px;
+}
+
+/* =========================================
+   CARD HEADER (RED)
+========================================= */
+.card header {
+  padding: 22px;
+  background: linear-gradient(90deg,#b51c1c 0%, #d62828 60%, #ef4444 100%);
+  color: #fff;
+  border: none;
+  margin: 0;
+}
+
+.card header h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: .4px;
+}
+
+/* =========================================
+   FORM GRID
+========================================= */
+.form {
+  padding: 26px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 28px;
+}
+
+.form .full {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   LABELS + INPUTS
+========================================= */
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #a66cff;
+  box-shadow: 0 0 0 3px rgba(166,108,255,.18);
+}
+
+/* =========================================
+   FIELDSET (for 0001 forms)
+========================================= */
+.fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px 14px 10px;
+  background: #fff;
+}
+
+.fieldset > legend {
+  padding: 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-left: 4px;
+}
+
+/* =========================================
+   RADIO + CHECKBOX FIXES
+========================================= */
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  height: auto;
+  accent-color: #b51c1c;
+}
+
+.choices,
+.radio-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+
+.radio-inline,
+.checkbox-line {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #1f2937;
+}
+
+.checkbox-line input[type="checkbox"] {
+  margin-top: 2px;
+}
+
+.confirm {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+/* =========================================
+   COURSE GRID (for 0002)
+========================================= */
+.course-grid {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  column-gap: 36px;
+  row-gap: 14px;
+  padding-top: 6px;
+  align-items: start;        /* top-align both columns */
+}
+
+.course-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #111827;
+  font-size: 17px;
+  margin: 6px 0 10px;        /* clearer spacing above/below */
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+.actions {
+  padding-top: 10px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+button {
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg,#ff0000,#b70606);
+  color: #fff;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(166,108,255,.35);
+}
+
+button.secondary {
+  background: #eef2ff;
+  color: #1f2937;
+}
+
+.note {
+  margin-left: auto;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* =========================================
+   PROGRAM FIX
+========================================= */
+.program-block .program-wide {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  width: 100%;
+  justify-content: space-between;
+  gap: 16px 28px;
+  padding-top: 4px;
+}
+
+.program-block .program-wide label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.program-block .program-wide input[type="radio"] {
+  transform: translateY(1px);
+}
+
+/* =========================================
+   FEEDBACK ROW SEPARATORS (0006 table-style)
+========================================= */
+
+.feedback-row {
+  display: grid;
+  grid-template-columns: 40% 30% 30%;
+  padding: 12px 0;
+  border-bottom: 2px solid #e5e7eb; /* clean light separator like reference */
+}
+
+.feedback-row:last-child {
+  border-bottom: none;
+}
+
+.feedback-row div {
+  padding-right: 18px;
+}
+
+.feedback-rating {
+  display: flex;
+  gap: 22px;           /* increased spacing between 1-5 */
+  align-items: center;
+  white-space: nowrap;
+  padding-left: 10px;  /* pushes ratings slightly right for cleaner alignment */
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 760px) {
+
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .note {
+    margin-left: 0;
+  }
+  
+  .program-block .program-wide {
+    justify-content: flex-start;
+    gap: 12px 18px;
+  }
+}
